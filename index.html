@@ -9,6 +9,7 @@
     >
     <title>Weather Goblin</title>
     <link rel="stylesheet" href="styles.css">
+    <script type="module" src="site-footer.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -45,16 +46,10 @@
           <p><a href="privacy/">Read the privacy policy</a></p>
         </section>
       </div>
+
+      <p class="credit">Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a>.</p>
     </main>
 
-    <footer class="site-footer">
-      <div class="footer-links">
-        <a href="https://wlkr.si">
-          <img src="https://wlkr.si/brand/part-of-wlkr-si-light.svg" alt="Part of WLKR.SI" width="184" height="32">
-        </a>
-        <a href="https://github.com/scwlkr/weather-goblin">View source</a>
-      </div>
-      <p>© 2026 Shane Walker. Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a>.</p>
-    </footer>
+    <wlkr-footer github="https://github.com/scwlkr/weather-goblin"></wlkr-footer>
   </body>
 </html>
